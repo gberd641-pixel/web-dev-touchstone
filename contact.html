@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Contact &amp; Pre-Orders</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <img src="bakery-logo_c.png" alt="North Star Bakery logo" width="120" height="120">
+    <h1>Contact &amp; Pre-Orders</h1>
+    <p>[Page intro placeholder]</p>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About North Star Bakery</a></li>
+        <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Visit Our Bakery</h2>
+      <p><strong>Location: [Placeholder]</strong> </p>
+      <p><strong>Phone: [Placeholder]</strong> </p>
+      <p><strong>Hours of Operation: [Placeholder]</strong></p>
+      <ul>
+        <li>[Placeholder hours and days]</li>
+        <li>[Placeholder hours and days]</li>
+        <li>[Placeholder hours and days]</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Pre-Order &amp; General Inquiry Form</h2>
+      <p>[Form instructions placeholder]</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Customer Contact Information</legend>
+
+          <p>
+            <label for="customer-name">Full Name (Required):</label><br>
+            <input type="text" id="customer-name" name="customer-name" required minlength="2" pattern="[A-Za-z\s'-]+" title="Please enter your name using letters, spaces, hyphens, or apostrophes.">
+          </p>
+
+          <p>
+            <label for="customer-email">Email Address (Required):</label><br>
+            <input type="email" id="customer-email" name="customer-email" required>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order or Inquiry Details</legend>
+
+          <p>
+            <label for="request-type">Request Type (Required):</label><br>
+            <select id="request-type" name="request-type" required>
+              <option value="">-- Select a Request Type --</option>
+              <option value="pre-order">Bakery Pre-Order</option>
+              <option value="custom-cake">Custom Cake Inquiry</option>
+              <option value="general-question">General Question</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="pickup-date">Preferred Pickup Date (Required):</label><br>
+            <input type="date" id="pickup-date" name="pickup-date" required>
+          </p>
+
+          <p>
+            <label for="item-details">Item Details or Message (Required):</label><br>
+            <textarea id="item-details" name="item-details" rows="5" cols="40" required placeholder="[Enter item names, quantities, or your question here]"></textarea>
+          </p>
+
+          <p>
+            <label for="allergy-notes">Allergy &amp; Dietary Notes (Optional):</label><br>
+            <textarea id="allergy-notes" name="allergy-notes" rows="3" cols="40" placeholder="[List any nut, dairy, gluten, or other allergy considerations]"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit Request</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+    <p>[Footer contact placeholder: 123 Main Street | (555) 123-4567]</p>
+  </footer>
+
+</body>
+</html>
